@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "1.0.0",
-  "url": "https://github.com/Ender909v1/EdRoid-releases/releases/download/v1.0.0/EdRoid-1.0.0.apk",
-  "notes": "New in 1.0.0:\n- Native Unity (IL2CPP) live translation: translate Unity IL2CPP PC games directly on your phone with zero .NET runtime, instant start, Alt+T live toggle, and editable custom glossary (EdRoid-Translate/glossary.txt).\n- Translate APK (side menu \u203a Translate APK): build locally re-signed English (-EN.apk) or Vietnamese (-VI.apk) copies of Unity (IL2CPP), RPG Maker MV/MZ, and Ren'Py APKs right on your phone.\n- Vietnamese (Ti\u1ebfng Vi\u1ec7t) translation across RPG Maker MV/MZ, Unity (Mono & IL2CPP), and Translate APK (including English \u2192 Vietnamese), with bundled Be Vietnam Pro fonts so Vietnamese text renders in one clean, uniform style.\n- Better Japanese names and game menus: automatically rescues untranslated Japanese character names and honorifics, plus a built-in zero-overhead Game Menu & UI Dictionary for natural English and Vietnamese menus.",
-  "size": 183881726
+  "versionCode": 62,
+  "versionName": "1.1.0",
+  "url": "https://github.com/Ender909v1/EdRoid-releases/releases/download/v1.1.0/EdRoid-1.1.0.apk",
+  "notes": "- Much more accurate gameplay translations (English & Vietnamese) using online neural translation first with automatic offline ML Kit fallback \u2014 zero extra storage bloat and less RAM while playing\n- Faster, batched translation for RPG Maker MV/MZ games and APKs (with fresh re-translation when tapping Translate again)\n- Smart multi-line dialogue joining & balanced line re-wrapping across \\n and Unity TMP <br> tags, plus speech-bubble auto-fit\n- Fixed Unity typewriter-prefix spam so dialogue translates cleanly once per line instead of flickering partial fragments\n- Added Clear cached translations (re-translate) and optional Download offline backup (~30 MB) to Unity translation settings, plus expanded game UI terms and punctuation cleanup",
+  "size": 183910654
 }
