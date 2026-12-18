@@ -3,7 +3,7 @@
 Play PC games on your Android phone. Copy a game folder to the phone, add it in EdRoid, tap **Launch**.
 
 <!-- download -->
-### [⬇ Download EdRoid 0.9.9 (175 MB)](https://github.com/Ender909v1/EdRoid-releases/releases/download/v0.9.9/EdRoid-0.9.9.apk)
+### [⬇ Download EdRoid 1.0.0 (175 MB)](https://github.com/Ender909v1/EdRoid-releases/releases/download/v1.0.0/EdRoid-1.0.0.apk)
 <!-- /download -->
 
 What's new in this version: [release notes](https://github.com/Ender909v1/EdRoid-releases/releases/latest)
