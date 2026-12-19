@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "1.1.0",
-  "url": "https://github.com/Ender909v1/EdRoid-releases/releases/download/v1.1.0/EdRoid-1.1.0.apk",
-  "notes": "- Much more accurate gameplay translations (English & Vietnamese) using online neural translation first with automatic offline ML Kit fallback \u2014 zero extra storage bloat and less RAM while playing\n- Faster, batched translation for RPG Maker MV/MZ games and APKs (with fresh re-translation when tapping Translate again)\n- Smart multi-line dialogue joining & balanced line re-wrapping across \\n and Unity TMP <br> tags, plus speech-bubble auto-fit\n- Fixed Unity typewriter-prefix spam so dialogue translates cleanly once per line instead of flickering partial fragments\n- Added Clear cached translations (re-translate) and optional Download offline backup (~30 MB) to Unity translation settings, plus expanded game UI terms and punctuation cleanup",
-  "size": 183910654
+  "versionCode": 63,
+  "versionName": "1.2.0",
+  "url": "https://github.com/Ender909v1/EdRoid-releases/releases/download/v1.2.0/EdRoid-1.2.0.apk",
+  "notes": "- Fix Unity IL2CPP mid-session crashes (safe layout rebuilds, destroyed-object liveness guards, 1024x1024 Vietnamese TMP atlas with pinned material/texture, and *.prev.log rotation)\n- Bigger, cleaner translated text with Barlow Semi Condensed font and full-size-first dialog fitting (72% readable floor)\n- Toggleable Big Subtitle Bar (draggable, resizable A-/A+) for both Windows games (Gear menu) and translated APKs\n- Faster live Unity IL2CPP translation with batched requests and 2-thread RPG Maker batching\n- Improved Vietnamese & English translation quality (hiragana compound normalization and natural UI/dialogue polish)\n- In-place APK updates keeping save data, plus save backup/restore helper\n- Background execution with progress notifications for translations, APK patching, and downloads",
+  "size": 183971800
 }
