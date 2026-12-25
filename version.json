@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "1.2.0",
-  "url": "https://github.com/Ender909v1/EdRoid-releases/releases/download/v1.2.0/EdRoid-1.2.0.apk",
-  "notes": "- Fix Unity IL2CPP mid-session crashes (safe layout rebuilds, destroyed-object liveness guards, 1024x1024 Vietnamese TMP atlas with pinned material/texture, and *.prev.log rotation)\n- Bigger, cleaner translated text with Barlow Semi Condensed font and full-size-first dialog fitting (72% readable floor)\n- Toggleable Big Subtitle Bar (draggable, resizable A-/A+) for both Windows games (Gear menu) and translated APKs\n- Faster live Unity IL2CPP translation with batched requests and 2-thread RPG Maker batching\n- Improved Vietnamese & English translation quality (hiragana compound normalization and natural UI/dialogue polish)\n- In-place APK updates keeping save data, plus save backup/restore helper\n- Background execution with progress notifications for translations, APK patching, and downloads",
-  "size": 183971800
+  "versionCode": 64,
+  "versionName": "1.3.0",
+  "url": "https://github.com/Ender909v1/EdRoid-releases/releases/download/v1.3.0/EdRoid-1.3.0.apk",
+  "notes": "- Image text translation (OCR): translate text inside game screens, dragged areas, screenshots/manga (Translate image tab), and offline RPG Maker img/ assets into English or Vietnamese\n- Vertical Japanese manga & furigana support: right-to-left column clustering, vertical & horizontal furigana filtering, and background-matched text cards\n- Major Japanese to English & Vietnamese translation upgrade: speaker splitting, RPG Maker & live VN speaker-aware Vietnamese register (ta/ng\u01b0\u01a1i/c\u1eadu/t\u1edb), session character-name memory, and mid-sentence linebreak joining\n- Multi-genre polish across light novels, manga, visual novels, JRPGs, isekai, romance, horror, gacha, samurai, sci-fi, plus English/Korean/Chinese RPG to Vietnamese & English fixes",
+  "size": 184246351
 }
